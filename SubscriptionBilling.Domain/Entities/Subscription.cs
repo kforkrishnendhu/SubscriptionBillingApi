@@ -12,5 +12,6 @@ public class Subscription
     public DateTime StartDate{get;set;}=DateTime.UtcNow;
     public DateTime NextBillingDate{get;set;}
     public DateTime? CancelledAt{get;set;}
+    public string? PaymentMethodId { get; set; } // provider's saved payment method, used for renewals
     public List<Payment> Payments{get;set;}=new();
 }
