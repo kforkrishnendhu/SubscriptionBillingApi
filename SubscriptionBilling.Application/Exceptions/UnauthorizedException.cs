@@ -1,5 +1,6 @@
 namespace SubscriptionBilling.Application.Exceptions;
-public class UnauthorizedException : exception
+
+public class UnauthorizedException : Exception
 {
-    public UnauthorizedException(string message):base(message){}
+    public UnauthorizedException(string message) : base(message) { }
 }
